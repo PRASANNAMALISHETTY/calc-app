@@ -1,0 +1,18 @@
+<h1>Basic Calculator</h1>
+
+<%= form_with url: "/calculator/result", method: :get do %>
+  <p>
+    <%= number_field_tag :num1, nil, placeholder: "First number" %>
+  </p>
+
+  <p>
+    <%= number_field_tag :num2, nil, placeholder: "Second number" %>
+  </p>
+
+  <p>
+    <button name="operation" value="add">+</button>
+    <button name="operation" value="subtract">−</button>
+    <button name="operation" value="multiply">×</button>
+    <button name="operation" value="divide">÷</button>
+  </p>
+<% end %>
